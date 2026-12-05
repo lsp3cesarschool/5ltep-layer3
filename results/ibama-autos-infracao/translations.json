@@ -414,6 +414,86 @@
    "text": "Verificação de sazonalidade mostra que a razão de 2024-01 (0,33) está abaixo de 1 em todos os anos anteriores (2014-2023), e o mesmo mês se desviou abaixo em 9 de 10 anos. Este padrão de desempenho inconsistente em janeiro ao longo das décadas indica fortemente um padrão sazonal (SP). A anomalia também foi sinalizada em 12 janeiros históricos, reforçando a sazonalidade. Não há eventos de política registrados, e problemas de qualidade de dados (cancelados/no_id) estão presentes, mas não são o principal fator aqui, já que o padrão persiste anualmente. O teste Page-Hinkley descarta uma mudança de nível, apoiando a sazonalidade em vez de mudanças genuínas.",
    "model": "qwen3:4b",
    "version": "2612d7409ea0"
+  },
+  "f0f6c3614d0c7c3da2c174584d66c135ec03281f86413f65ce14f169bf2f49aa": {
+   "text": "A anomalia é janeiro de 1983. A verificação de sazonalidade mostra que a razão de janeiro de 1983 em relação à mediana dos 12 meses anteriores é 0,14, enquanto janeiro de 1982 foi 2,19. O mesmo mês calendário se desviou abaixo de 1 em 0 anos, portanto não há padrão sazonal. Não há eventos conhecidos em +-6 meses. Os dados mostram que não há cancelamentos ou IDs ausentes (cancelled=0, no_id=0) para janeiro de 1983. O valor (4,9e-08) é implausivelmente baixo para uma série não cancelada (mediana dos meses anteriores foi 3,55e-07). Isso sugere um problema de qualidade de dados, como falha na reportagem ou correção retroativa, já que o valor baixo persiste sem explicação de evento. O teste Page-Hinkley mostra que não há mudança sustentada de nível, excluindo mudanças genuínas de fiscalização. Portanto, DQE melhor explica a anomalia.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "1cc914983fc0caf0c42560271c6051d3de49ba65570d4fb3aa85421f51f8ab4d": {
+   "text": "Verificação de sazonalidade mostra que a razão para o mês calendário 6 tem estado acima de 1 por 7 de 1.000 anos, indicando um padrão recorrente. A anomalia também foi sinalizada em 1986-06, sugerindo consistência histórica. O mesmo mês se desviou na mesma direção (acima da mediana) em 7 anos, apoiando o padrão sazonal. Não há sinais de qualidade de dados (registros cancelados ou sem id) presentes. O evento conhecido (novo decreto em 2008-07) é demais para explicar a anomalia de junho de 2008. Portanto, a anomalia alinha-se com o padrão sazonal em vez de problemas de dados ou mudanças políticas.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "f6c479acc32748ca27ea25dbe0541287899836dc0b91a7918cbbefb522903a50": {
+   "text": "Verificação de sazonalidade mostra que a razão para 2011-11 (3,33) está acima de 1 em 7 de 10 anos, indicando um padrão consistente. Nenhum outro ano teve o mesmo mês sinalizado como anomalia. Eventos conhecidos (ex.: Novo Código Florestal em 2012-05) estão muito distantes para explicar 2011-11. Verificações de qualidade de dados: nenhum registro cancelado (44) ou problema no_id (0). A direção da anomalia (aumento) alinha-se com padrões históricos, não sendo um problema de dados. Não houve eventos políticos nos últimos 6 meses para 2011-11. Portanto, trata-se de uma mudança genuína de fiscalização (GES).",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "f31ca6d8c1ed829d3311db45d8068ff099001cb77f0010beb1aefd39be8fa866": {
+   "text": "Verificação de sazonalidade indica que 9/10 anos anteriores tiveram razões abaixo de 1 para janeiro, o que sugere uma tendência descendente consistente. O mesmo mês foi sinalizado em 2020-2 024, indicando atividade baixa recorrente. No entanto, o valor de 2014-01 (39,7M) é muito baixo comparado com a mediana de 2013 (258,1M), mas não há problemas de qualidade de dados (no_id=0, cancelled=7). Não há eventos de política em +-6 meses. A queda da razão alinha-se com padrões históricos, não com uma anomalia única.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "b9a169647423cfbdc8c2e75eefe1b304a4e5dd9cf2aa11050fdf34dcf088675e": {
+   "text": "Verificação de sazonalidade mostra que a razão de 2020-01 (0,25) está abaixo de 1, correspondendo a 9 de 10 anos anteriores (todos <1). O padrão de direção da desvio (abaixo de 1) é consistente por décadas, indicando um padrão sazonal. O mesmo mês do calendário foi sinalizado em 2014-01, 2021-01, 2024-01, etc., confirmando comportamento anual recorrente. Não há eventos de política (como reforma monetária) que expliquem o timing. Problemas de dados (cancelados/no_id) estão presentes, mas não são a causa da anomalia (a razão persiste após 2020-01). O teste Page-Hinkley mostra ausência de mudança de nível, descartando mudanças súbitas. Assim, SP (Padrão Sazonal) melhor explica a anomalia.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "2f9c6a9c7f4fa498097e12c59d0c59aae02e3e77f04561ed2a95cb0a8159f7cc": {
+   "text": "Verificação de sazonalidade mostra que a razão de 2021-01 (0,12) está abaixo de 1 em 9 de 10 anos, indicando uma deviação consistente para baixo em janeiro ao longo das décadas. O mesmo mês calendário foi sinalizado em 2014, 2020, 2024 e 1983-1999, confirmando um padrão recorrente. Não há eventos de qualidade de dados em +-6 meses. Sinais de qualidade de dados: 'no_id' (10 registros) e 'cancelled' (11) são plausíveis, mas não severos o suficiente para explicar tal queda abrupta (-88%). O teste Page-Hinkley descarta mudança de nível. Portanto, trata-se de um padrão sazonal.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "48f1691e67022b6277a48e3f749e9e178a4acdac049756be1e786687b5e2480c": {
+   "text": "Verificação de sazonalidade mostra que a razão do mês calendário 1 para a mediana dos últimos 12 meses tem estado abaixo de 1 em 9 de 10 anos (2014-2023), indicando uma tendência descendente consistente em janeiro. O mesmo mês calendário foi sinalizado como anomalia em 1983, 1989, 1999, 2014, 2020, 2021, confirmando padrões sazonais recorrentes. Não há eventos de política em +-6 meses. Verificações de qualidade de dados (cancelado, no_id) mostram valores plausíveis sem passos abruptos ou duplicatas. A anomalia alinha-se com padrões sazonais históricos, não com um problema de dados ou mudança por política.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "ed9f3bc46c50e0f59868f5a44c137895d9e5f0fdb1b96e784d6cb81f568e038f": {
+   "text": "Verificação de sazonalidade indica que 7 de 1:10 anos anteriores tiveram razões abaixo de 1 para janeiro, indicando uma deviação consistente para baixo. O mesmo mês foi sinalizado em 12 outros anos, apoiando o padrão sazonal. No entanto, houve um conhecido mudança política em 2003-01 (mudança de administração federal), que é um evento PDC. A anomalia é grande, mas o padrão sazonal persiste por décadas. O teste Page-Hinkley não mostra deslocamento sustentado, excluindo GES. Os indicadores de qualidade de dados (cancelados, no_id) são zero, portanto, não há DQE. O evento político explica a queda, portanto, PDC é o melhor ajuste.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "6d5a0ffebc13796d5b41a485d20a910e488cd2ab09750500d11adfe61bb4c92a": {
+   "text": "Verificação de sazonalidade mostra que o mês calendário 5 historicamente se desviou abaixo da mediana em 5 de 10 anos (2003-05: 0.54, 2000-05: 0.57, 1998-05: 0.93, 1999-05: 1.15, 2001-05: 0.99), mas o mesmo mês não foi sinalizado em outros anos. A anomalia é grande (-64%) mas o padrão sazonal não é consistente (ex.: 1996-05: 6.62). Não há eventos políticos dentro de +-6 meses. Verificações de qualidade de dados: nenhum auto cancelado (cancelado=29) ou registros sem ID (0) no mês anômico. O teste de mudança de nível sustentado (Page-Hinkley) foi negativo. O desvio é grande, mas não explicado por sazonalidade ou eventos. Portanto, é um evento de qualidade de dados.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "56ac82ac4581b31fd44732427a889c074476bddd2ea8641187f952d1beb3b8db": {
+   "text": "Verificação de sazonalidade mostra que a razão do mês calendário 1 para a mediana dos 12 meses anteriores foi abaixo de 1 em 8 de 10 anos (2000-2009), indicando uma deviação consistente para baixo em janeiro. O mesmo mês foi sinalizado como anomalia em 12 anos (1983-2024), confirmando um padrão recorrente. Não há eventos de qualidade de dados ou problemas de dados (registros cancelados/não_id são 0). Um teste Page-Hinkley mostra uma mudança sustentada, mas isso se alinha com o padrão sazonal. A grande deviação é explicada pelo padrão sazonal, não pela qualidade de dados.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "9abb083fc08713561f1b07aa24064dee5d16ec4dd117688746644538dadc37b5": {
+   "text": "Verificação de sazonalidade mostra que o mês calendário 1 se desviou consistentemente abaixo da mediana em 8/10 anos (2002-2012), com razões <1. O mesmo mês foi sinalizado como anomalia em 12 outros anos (1983, 1989, 1996-2024). Este padrão corresponde ao SP (Padrão Sazonal) - ciclo anual recorrente de fiscalização. Nenhum evento de política explica este mês específico (o novo Código Florestal em 2012-05 é 4 meses depois). Os sinais de qualidade de dados (cancelado/no_id) são zero para 2012-01. A pontuação do ensemble (0.52) e os detectores zscore/mad confirmam a anomalia, mas a sazonalidade domina.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "4df3ea8672b94cc45df45636b34730dd6acc58dc230927db78ffdf7c249e7eaa": {
+   "text": "Verificação de sazonalidade mostra que a razão de janeiro de 2014 (0,34) está abaixo de 1, e o mesmo mês do calendário se desviou na mesma direção (abaixo de 1) em 9 de 10 anos anteriores. Este padrão descendente consistente ao longo dos anos indica um padrão sazonal (SP) em vez de um evento único. O conjunto sinalizou isso devido a anomalias estatísticas, mas o padrão histórico corresponde ao comportamento sazonal. Não há eventos de política ou problemas de dados (como registros cancelados ou no_id) para este mês. O teste de mudança de nível sustentado foi negativo, excluindo mudanças estruturais.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "db71adaa7cd2807fb265f8722abb6f737837fa70ef2a3cdd006922f5e72d038e": {
+   "text": "Verificação de sazonalidade mostra que a razão de 2017-01 (0,33) está abaixo de 1, consistente com os anos anteriores (mediana da razão 0,48). Todos os 10 anos anteriores tiveram razões abaixo de 1, e o mês foi sinalizado em 10/10 anos. Isso indica um padrão sazonal persistente (SP) em vez de uma anomalia isolada. Não há eventos de qualidade de dados ou problemas de dados (registros cancelados/não_id). A anomalia persiste, mas é explicada pela sazonalidade histórica.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "d2715f887937376c32addbf1a2544de7e8d244ab229d15c4600bb4ba912865fc": {
+   "text": "Verificação de sazonalidade mostra que o mês de 2019-01 estava abaixo da mediana (razão 0,29) e mesma direção em 10 anos. O mesmo mês do calendário foi sinalizado em 12 anos anteriores, confirmando um padrão descendente consistente. Não há eventos que expliquem o timing (mudança política em janeiro de 2019 é imediata, mas não é uma mudança por política). Os registros mostram que não houve cancelamentos ou IDs faltantes em 2019-01, mas o teste Page-Hinkley indica uma mudança de nível dentro de 2 meses. Como a sazonalidade é forte e as verificações de qualidade de dados estão limpas (sem cancelamentos/IDs), a anomalia é sazonal (SP).",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "94a4e382d453f1349573715cab72b141d8f6bbdd0d16f8c467d31b6dca79d0d5": {
+   "text": "Verificação de sazonalidade mostra que a razão de 2021-01 (0,37) está abaixo de 1, consistente com 10 anos tendo desvios semelhantes. O mesmo mês do calendário foi sinalizado em 12 anos anteriores, indicando padrão sazonal recorrente. Não há eventos de política em +-6 meses. Verificações de qualidade de dados: não há burst de autos cancelados (11 vs mediana 768), no_id é 10 (não extremo). Teste Page-Hinkley mostra que não há mudança de nível sustentada. Assim, anomalia alinha-se com padrão sazonal.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
+  },
+  "40676b8802d0c76bb708b9e5882e55b6f1ed17410ab79c34c62b325ee4d69199": {
+   "text": "Verificação de sazonalidade mostra que a razão de 2024-01 (0,33) está abaixo de 1 para todos os anos anteriores (2014-2023). O mesmo mês do calendário se desviou abaixo de 1 em 9 de 1.0 anos e foi sinalizado em 12 anos anteriores (1983-2021). Isso corresponde à definição de padrão sazonal: desvio anual recorrente na mesma direção. Não há eventos de política ou problemas de dados (por exemplo, sem cancelamentos, identificadores) que expliquem o timing. O score do ensemble (0,57) e os detectores zscore/mad confirmam a anomalia, mas a sazonalidade se encaixa no padrão recorrente.",
+   "model": "qwen3:4b",
+   "version": "2612d7409ea0"
   }
  }
 }
